@@ -1,8 +1,12 @@
-STT,Ten hang,Tien thue,Thanh tien
-1,Ban phim,50000,550000
-2,Chuot khong day,30000,330000
-3,Man hinh,300000,3300000
-4,Tai nghe,80000,880000
-5,Loa Bluetooth,120000,1320000
-6,O cung SSD,150000,1650000
-7,RAM 16GB,110000,1210000
+Ten hang,Ma hang,Tien thue,Thanh Tien
+Gao Thom,MH01,5000,55000
+Duong Trang,MH02,3000,33000
+Dau An,MH03,4000,44000
+Nuoc Mam,MH04,2500,27500
+Ca Phe,MH05,6000,66000
+Ten hang,Ma hang,Tien thue,Thanh Tien
+Tra Xanh,MH06,2000,22000
+Sua Tuoi,MH07,3500,38500
+Banh Mi,MH08,1500,16500
+Trai Cay,MH09,4500,49500
+Nuoc Ngot,MH10,2000,22000
