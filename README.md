@@ -2,7 +2,7 @@
 
 ## 1. Thông tin sinh viên
 - Họ và tên: Lường Kiên
-- Mã sinh viên: 2400171
+- Mã sinh viên: 2400151
 - Lớp: CNTT
 
 ## 2. Nội dung bài thực hành
